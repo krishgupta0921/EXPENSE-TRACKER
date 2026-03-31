@@ -1,0 +1,101 @@
+body {
+    background: linear-gradient(135deg, #eef2f7, #f8f9fa);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Summary Card */
+.summary-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Expense Table Card */
+.expense-card {
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Table */
+.table thead {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f5ff;
+    transition: 0.2s;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    border: none;
+}
+
+.btn-outline-danger {
+    transition: 0.2s;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 16px;
+}
+
+/* Total Text */
+.total-box {
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .summary-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .expense-card {
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        }
+
+        .table thead {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .btn-primary, .btn-outline-primary {
+            border-radius: 8px;
+        }
+
+        .modal-content {
+            border-radius: 12px;
+        }
+
+        .total-box {
+            font-size: 1.2rem;
+        }
